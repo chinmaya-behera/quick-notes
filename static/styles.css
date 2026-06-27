@@ -1,0 +1,128 @@
+:root {
+  --bg: #0b1220;
+  --card: rgba(255, 255, 255, 0.06);
+  --text: #e6edf3;
+  --muted: rgba(230, 237, 243, 0.7);
+  --accent: #7c5cff;
+  --danger: #ff4d4d;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: radial-gradient(1200px 600px at 20% 0%, rgba(124, 92, 255, 0.25), transparent),
+              radial-gradient(1000px 500px at 90% 10%, rgba(0, 200, 255, 0.18), transparent),
+              var(--bg);
+  color: var(--text);
+  display: flex;
+  justify-content: center;
+  padding: 30px 14px;
+}
+
+.app {
+  width: 980px;
+  max-width: 100%;
+}
+
+h1 {
+  margin: 0 0 18px;
+  font-size: 28px;
+}
+
+h2 {
+  margin: 24px 0 12px;
+  font-size: 18px;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.composer {
+  background: var(--card);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  padding: 16px;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+textarea {
+  width: 100%;
+  resize: vertical;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(0,0,0,0.25);
+  color: var(--text);
+  outline: none;
+}
+
+textarea:focus {
+  border-color: rgba(124, 92, 255, 0.7);
+}
+
+.actions {
+  margin-top: 12px;
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  appearance: none;
+  border: 0;
+  border-radius: 12px;
+  padding: 10px 14px;
+  cursor: pointer;
+  background: linear-gradient(90deg, rgba(124, 92, 255, 1), rgba(0, 200, 255, 0.9));
+  color: white;
+  font-weight: 700;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.message {
+  margin-top: 10px;
+  min-height: 18px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.message.error { color: var(--danger); }
+
+.notes {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+.note {
+  background: var(--card);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  padding: 14px;
+}
+
+.note .meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  color: var(--muted);
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.note .content {
+  white-space: pre-wrap;
+  word-break: break-word;
+  line-height: 1.35;
+}
+

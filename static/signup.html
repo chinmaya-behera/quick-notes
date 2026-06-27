@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Notes App - Sign up</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <h1>Quick Notes</h1>
+
+    <div class="auth">
+      <h2>Sign up</h2>
+
+      <form id="signupForm" autocomplete="off">
+        <label>Username</label>
+        <input id="signupUsername" type="text" required autocomplete="username" />
+
+        <label style="margin-top:10px;">Password</label>
+        <input id="signupPassword" type="password" required autocomplete="new-password" />
+
+        <button type="submit" style="width:100%;margin-top:10px;">Create account</button>
+      </form>
+
+      <div id="authMessage" class="message" aria-live="polite"></div>
+
+      <div class="linkrow">
+        <a href="index.html">Go to notes</a>
+        <span style="opacity:.6;">|</span>
+        <a href="login.html">Login</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="auth.js"></script>
+</body>
+</html>
+

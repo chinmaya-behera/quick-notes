@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Notes App</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;">
+      <h1 style="margin:0;">Quick Notes</h1>
+      <div style="color:rgba(230,237,243,.7);font-size:14px;" id="who"></div>
+    </div>
+
+    <div id="auth" class="composer" style="margin-top:16px;">
+      <h2 style="margin-top:0;">Login required</h2>
+      <div class="linkrow" style="margin-top:10px;">
+        <a href="login.html">Login</a>
+        <span style="opacity:.6;">|</span>
+        <a href="signup.html">Sign up</a>
+      </div>
+      <div id="authMessage" class="message" aria-live="polite"></div>
+    </div>
+
+    <div id="notesScreen" style="display:none;">
+      <form id="noteForm" class="composer" autocomplete="off" style="margin-top:16px;">
+        <label for="content">Write a note</label>
+        <textarea id="content" name="content" rows="4" placeholder="Type your note..." required></textarea>
+        <div class="actions">
+          <button type="submit">Save Note</button>
+          <button type="button" id="logoutBtn" style="background:rgba(255,255,255,.08);">Logout</button>
+        </div>
+        <div id="message" class="message" aria-live="polite"></div>
+      </form>
+
+      <h2>Saved Notes</h2>
+      <div id="notes" class="notes" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <script src="notes.js"></script>
+</body>
+</html>
+
+
+
